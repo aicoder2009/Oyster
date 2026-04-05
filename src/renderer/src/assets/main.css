@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-oyster-bg: #0f0a1a;
+  --color-oyster-surface: #1a1425;
+  --color-oyster-surface-alt: #241e30;
+  --color-oyster-border: #2e2640;
+
+  --color-oyster-purple-50: #f5f0ff;
+  --color-oyster-purple-100: #ede5ff;
+  --color-oyster-purple-200: #d4c4ff;
+  --color-oyster-purple-300: #b094ff;
+  --color-oyster-purple-400: #8b5cf6;
+  --color-oyster-purple-500: #7c3aed;
+  --color-oyster-purple-600: #6d28d9;
+  --color-oyster-purple-700: #5b21b6;
+
+  --color-oyster-teal-50: #f0fdfa;
+  --color-oyster-teal-100: #ccfbf1;
+  --color-oyster-teal-200: #99f6e4;
+  --color-oyster-teal-300: #5eead4;
+  --color-oyster-teal-400: #2dd4bf;
+  --color-oyster-teal-500: #14b8a6;
+  --color-oyster-teal-600: #0d9488;
+  --color-oyster-teal-700: #0f766e;
+}
